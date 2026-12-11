@@ -1,0 +1,148 @@
+AI_agent/.env.example
+  h_1ac8e66e792135 1-31
+AI_agent/.github/workflows/ci.yml
+  h_1ac8e66e792135 1-39
+AI_agent/.gitignore
+  h_1ac8e66e792135 1-19
+AI_agent/Makefile
+  h_1ac8e66e792135 1-53
+AI_agent/README.md
+  h_1ac8e66e792135 1-81
+AI_agent/backend/Dockerfile
+  h_1ac8e66e792135 1-15
+AI_agent/backend/app/agents/graph.py
+  h_1ac8e66e792135 1-282
+AI_agent/backend/app/agents/tools.py
+  h_1ac8e66e792135 1-158
+AI_agent/backend/app/auth.py
+  h_1ac8e66e792135 1-97
+AI_agent/backend/app/config.py
+  h_1ac8e66e792135 1-62
+AI_agent/backend/app/db/models.py
+  h_1ac8e66e792135 1-232
+AI_agent/backend/app/db/session.py
+  h_1ac8e66e792135 1-45
+AI_agent/backend/app/ingestion/chunking.py
+  h_1ac8e66e792135 1-46
+AI_agent/backend/app/ingestion/parsers.py
+  h_1ac8e66e792135 1-121
+AI_agent/backend/app/ingestion/pipeline.py
+  h_1ac8e66e792135 1-221
+AI_agent/backend/app/main.py
+  h_1ac8e66e792135 1-242
+AI_agent/backend/app/providers/embeddings.py
+  h_1ac8e66e792135 1-112
+AI_agent/backend/app/providers/llm.py
+  h_1ac8e66e792135 1-197
+AI_agent/backend/app/retrieval/search.py
+  h_1ac8e66e792135 1-142
+AI_agent/backend/app/schemas.py
+  h_1ac8e66e792135 1-92
+AI_agent/backend/migrations/README.md
+  h_1ac8e66e792135 1-5
+AI_agent/backend/requirements.txt
+  h_1ac8e66e792135 1-26
+AI_agent/backend/tests/conftest.py
+  h_1ac8e66e792135 1-78
+AI_agent/backend/tests/test_api_and_agents.py
+  h_1ac8e66e792135 1-164
+AI_agent/data/seed/csv/app_events.csv
+  h_1ac8e66e792135 1-1001
+AI_agent/data/seed/csv/customers.csv
+  h_1ac8e66e792135 1-102
+AI_agent/data/seed/csv/plans.csv
+  h_1ac8e66e792135 1-4
+AI_agent/data/seed/csv/roaming_purchases.csv
+  h_1ac8e66e792135 1-501
+AI_agent/data/seed/csv/subscriptions.csv
+  h_1ac8e66e792135 1-102
+AI_agent/data/seed/documents/premium_mobile_plan.pdf
+  h_1ac8e66e792135 1-68
+AI_agent/data/seed/documents/premium_mobile_plan_v2.pdf
+  h_1ac8e66e792135 1-68
+AI_agent/data/seed/documents/restricted_policy.pdf
+  h_1ac8e66e792135 1-68
+AI_agent/data/seed/documents/support_faq.html
+  h_1ac8e66e792135 1-10
+AI_agent/data/seed/expected_aggregates.json
+  h_1ac8e66e792135 1-10
+AI_agent/data/seed/golden_questions.jsonl
+  h_1ac8e66e792135 1-25
+AI_agent/databricks/README.md
+  h_1ac8e66e792135 1-13
+AI_agent/docker-compose.yml
+  h_1ac8e66e792135 1-53
+AI_agent/docs/architecture.md
+  h_1ac8e66e792135 1-17
+AI_agent/docs/build_status.md
+  h_1ac8e66e792135 1-13
+AI_agent/docs/data_dictionary.md
+  h_1ac8e66e792135 1-19
+AI_agent/docs/runbook.md
+  h_1ac8e66e792135 1-38
+AI_agent/docs/security.md
+  h_1ac8e66e792135 1-10
+AI_agent/frontend/Dockerfile
+  h_1ac8e66e792135 1-11
+AI_agent/frontend/index.html
+  h_1ac8e66e792135 1-18
+AI_agent/frontend/nginx.conf
+  h_1ac8e66e792135 1-16
+AI_agent/frontend/package-lock.json
+  h_1ac8e66e792135 1-1906
+AI_agent/frontend/package.json
+  h_1ac8e66e792135 1-23
+AI_agent/frontend/src/App.tsx
+  h_1ac8e66e792135 1-83
+AI_agent/frontend/src/api/client.ts
+  h_1ac8e66e792135 1-69
+AI_agent/frontend/src/main.tsx
+  h_1ac8e66e792135 1-13
+AI_agent/frontend/src/pages/AdminPage.tsx
+  h_1ac8e66e792135 1-44
+AI_agent/frontend/src/pages/AnalyticsPage.tsx
+  h_1ac8e66e792135 1-67
+AI_agent/frontend/src/pages/ChatPage.tsx
+  h_1ac8e66e792135 1-169
+AI_agent/frontend/src/pages/DocumentsPage.tsx
+  h_1ac8e66e792135 1-78
+AI_agent/frontend/src/pages/LoginPage.tsx
+  h_1ac8e66e792135 1-63
+AI_agent/frontend/src/styles.css
+  h_1ac8e66e792135 1-365
+AI_agent/frontend/src/vite-env.d.ts
+  h_1ac8e66e792135 1
+AI_agent/frontend/tsconfig.json
+  h_1ac8e66e792135 1-21
+AI_agent/frontend/tsconfig.tsbuildinfo
+  h_1ac8e66e792135 1
+AI_agent/frontend/vite.config.ts
+  h_1ac8e66e792135 1-19
+AI_agent/ref_docs/Enterprise_RAG_Cursor_Build_Spec.md
+  h_1ac8e66e792135 1-169
+AI_agent/scripts/evaluate.py
+  h_1ac8e66e792135 1-103
+AI_agent/scripts/ingest.py
+  h_1ac8e66e792135 1-115
+AI_agent/scripts/seed.py
+  h_1ac8e66e792135 1-440
+AI_agent/storage/bronze/premium_mobile_plan_v1_premium_mobile_plan.pdf
+  h_1ac8e66e792135 1-68
+AI_agent/storage/bronze/premium_mobile_plan_v2_premium_mobile_plan_v2.pdf
+  h_1ac8e66e792135 1-68
+AI_agent/storage/bronze/restricted_policy_v1_restricted_policy.pdf
+  h_1ac8e66e792135 1-68
+AI_agent/storage/bronze/support_faq_v1_support_faq.html
+  h_1ac8e66e792135 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ff865f1236c09435e1f43bd81445745b867a2cc5",
+  "prompts": {},
+  "humans": {
+    "h_1ac8e66e792135": {
+      "author": "“anjani_dubey” <“anjani.dubey@telekom-digital.com”>"
+    }
+  }
+}
