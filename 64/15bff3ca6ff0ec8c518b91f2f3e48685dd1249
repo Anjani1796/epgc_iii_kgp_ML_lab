@@ -1,0 +1,22 @@
+AI_agent/README.md
+  h_1ac8e66e792135 77-78
+AI_agent/docs/architecture.md
+  h_1ac8e66e792135 5-6
+AI_agent/docs/build_status.md
+  h_1ac8e66e792135 14-15
+AI_agent/docs/project_explanation.md
+  h_1ac8e66e792135 1-190
+AI_agent/docs/validation_tests.md
+  h_1ac8e66e792135 1-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6415bff3ca6ff0ec8c518b91f2f3e48685dd1249",
+  "prompts": {},
+  "humans": {
+    "h_1ac8e66e792135": {
+      "author": "“anjani_dubey” <“anjani.dubey@telekom-digital.com”>"
+    }
+  }
+}
