@@ -74,6 +74,8 @@ Recorded results land in `reports/evaluation.json`. Do not treat hash-embedding 
 
 ## Docs
 
+- [**Project explanation**](docs/project_explanation.md) — what / why / how (portfolio & demo narrative)
+- [**Validation & tests**](docs/validation_tests.md) — pytest, golden eval, manual checklist, recorded results
 - [Architecture](docs/architecture.md)
 - [Runbook](docs/runbook.md)
 - [Security](docs/security.md)

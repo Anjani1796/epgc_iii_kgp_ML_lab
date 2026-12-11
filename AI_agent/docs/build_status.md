@@ -11,3 +11,5 @@
 | 7 Databricks adapters | Stub only | Unverified — no workspace used |
 
 Verified locally (2026-03-11): `pytest` 8 passed; golden eval **26/26** on extractive+hash embeddings; frontend `npm run build` ok. Docker/pgvector path not exercised on this host (Docker unavailable).
+
+Documentation: [project_explanation.md](project_explanation.md), [validation_tests.md](validation_tests.md).

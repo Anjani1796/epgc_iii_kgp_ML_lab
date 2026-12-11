@@ -2,6 +2,8 @@
 
 Local portfolio implementation of an enterprise knowledge + analytics assistant.
 
+For the full narrative (problem, capabilities, interview framing), see [project_explanation.md](project_explanation.md). For how we validate behavior, see [validation_tests.md](validation_tests.md).
+
 - **UI:** React/TypeScript/Vite chat with citations, upload, analytics, admin eval view
 - **API:** FastAPI with JWT demo auth (not production OIDC)
 - **Orchestration:** LangGraph StateGraph — classify → knowledge → analytics → eligibility → synthesize
