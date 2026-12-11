@@ -1,0 +1,4 @@
+plan_id,name,country,monthly_price,eu_roaming_gb,intl_minutes
+PREMIUM-DE,Premium Germany,DE,49.99,25.0,100
+BASIC-DE,Basic Germany,DE,19.99,5.0,0
+PREMIUM-FR,Premium France,FR,44.99,25.0,100

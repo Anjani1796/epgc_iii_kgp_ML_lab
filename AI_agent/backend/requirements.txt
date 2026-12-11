@@ -1,0 +1,26 @@
+fastapi>=0.115.0,<0.129.0
+uvicorn[standard]>=0.34.0,<0.40.0
+pydantic>=2.10.0,<2.13.0
+pydantic-settings>=2.7.0,<2.13.0
+SQLAlchemy>=2.0.36,<2.1.0
+# Optional Postgres; not required for SQLite local demo
+psycopg[binary]>=3.2.10,<4.0.0; platform_python_implementation == "CPython"
+alembic>=1.14.0,<1.18.0
+python-multipart>=0.0.20,<0.0.30
+python-jose[cryptography]>=3.3.0,<3.5.0
+passlib[bcrypt]>=1.7.4,<1.8.0
+bcrypt>=4.2.0,<5.0.0
+PyMuPDF>=1.25.0,<1.27.0
+python-docx>=1.1.2,<1.3.0
+beautifulsoup4>=4.12.3,<4.14.0
+lxml>=5.3.0,<7.0.0
+pandas>=2.2.3,<3.0.0
+numpy>=2.0.0,<3.0.0
+langgraph>=0.2.60,<0.4.0
+langchain-core>=0.3.28,<0.4.0
+httpx>=0.28.1,<0.29.0
+pytest>=8.3.4,<9.0.0
+pytest-asyncio>=0.25.0,<0.26.0
+reportlab>=4.2.5,<6.0.0
+# Optional neural embeddings (often unavailable on very new Python versions)
+sentence-transformers>=3.3.1,<4.0.0; python_version < "3.14"
